@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+.DS_Store
+Thumbs.db
+
+*.swp
+.idea/
+.vscode/
+
+# Никогда не коммитим:
+# - личные черновики вне my-notes/ (их место там)
+# - скриншоты пробников (лучше текстом в my-notes/)
